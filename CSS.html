@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>document</title>
+  <style>
+    h1 {
+      color: brown;
+      background-color: plum;
+      text-align: center;
+      padding: 10px;
+    }
+
+    body {
+      background-image: url(vk.webp);
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    
+    .w {
+      height: 60px;
+      width: 200px;
+      background-color: blueviolet;
+      display: grid;
+      margin: 20px;
+      place-items: center;
+      color: white;
+      font-weight: bold;
+    }
+
+    
+    #e {
+      display: flex;
+      justify-content: space-evenly;
+      height: 400px;
+      width: 100%;
+      background-color: aquamarine;
+      margin-top: 20px;
+    }
+
+    #r {
+      background-color: aqua;
+      width: 300px;
+      text-align: center;
+      padding: 20px;
+      font-weight: bold;
+    }
+
+    #t {
+      flex: 1;
+      background-color: rgb(85, 72, 56);
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+
+    
+    select {
+      width: 200px;
+      padding: 8px;
+      border-radius: 5px;
+      background-color: plum;
+      color: brown;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+
+    #y {
+      background-color: blueviolet;
+      height: 40px;
+      width: 100%;
+      text-align: center;
+      color: white;
+      line-height: 40px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Hello</h1>
+  <img src="vk.webp" alt="Virat Kohli" style="display:block; margin:20px auto; width:200px;">
+
+  <div id="q">
+    <div class="w">Box1</div>
+    <div class="w">Box2</div>
+    <div class="w">Box3</div>
+    <div class="w">Box4</div>
+  </div>
+
+  <div id="e">
+    <div id="r">Sidebar</div>
+    <div id="t">
+      <p>Content Area</p>
+      <label for="players">Choose a player:</label>
+      <select id="players" name="players">
+        <option value="virat">Virat Kohli</option>
+        <option value="dhoni">MS Dhoni</option>
+        <option value="sachin">Sachin Tendulkar</option>
+        <option value="rohit">Rohit Sharma</option>
+      </select>
+    </div>
+  </div>
+
+  <div id="y">
+    He is Virat Kohli, a very famous player in world cricket. He has more ODI centuries in cricket history.
+  </div>
+</body>
+</html>
